@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="
+        http://www.springframework.org/schema/beans 
+        http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <bean class="com.monday.User" id="a1">
+    	<property name="uid" value="101"></property>
+    	<property name="uname" value="Akash"></property>
+    	<property name="ucity" value="Ahilyanagar"></property>
+    	<property name="p" ref="a2"></property>
+    </bean>
+    <bean class="com.monday.Product" id="a2">
+    	<property name="pid" value="11"></property>
+    	<property name="pname" value="Laptop"></property>
+    </bean>
+
+</beans>
